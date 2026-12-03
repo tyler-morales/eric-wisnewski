@@ -4,7 +4,7 @@ slug: valpo
 author:
   - eric-wisnewski
 date: 2026-12-03T15:41:00Z
-draft: true
+draft: false
 image: /images/uploads/IMG_5003.jpeg
 gallery:
   - /images/uploads/IMG_5004.jpeg
