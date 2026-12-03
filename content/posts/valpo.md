@@ -1,5 +1,5 @@
 ---
-title: Athletics-Recreation Ctr (ARC) - Valparaiso University
+title: Athletics-Recreation Center (ARC) - Valparaiso University
 slug: valpo
 author:
   - eric-wisnewski
