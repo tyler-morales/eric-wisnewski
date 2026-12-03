@@ -6,7 +6,10 @@ author:
 date: 2026-12-03T15:41:00Z
 draft: true
 image: /images/uploads/IMG_5003.jpeg
-gallery: []
+gallery:
+  - /images/uploads/IMG_5004.jpeg
+  - /images/uploads/IMG_5005.jpeg
+  - /images/uploads/IMG_5008.jpeg
 scoreboard:
   home: Valparaiso
   home_score: 74
